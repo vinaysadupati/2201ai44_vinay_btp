@@ -1,0 +1,91 @@
+adaptive-agentic-ids/
+│
+├── data/
+│   ├── raw/
+│   │   └── CICIDS2018_csv_files
+│   │
+│   ├── processed/
+│   │   └── cicids_multiclass_balanced.csv
+│   │
+│   └── sequences/
+│       └── lstm_sequences.npy
+│
+├── notebooks/
+│   ├── 01_data_analysis.ipynb
+│   ├── 02_feature_selection.ipynb
+│   ├── 03_model_experiments.ipynb
+│   └── 04_attention_visualization.ipynb
+│
+├── src/
+│   │
+│   ├── data/
+│   │   ├── load_dataset.py
+│   │   ├── clean_dataset.py
+│   │   ├── feature_selection.py
+│   │   └── windowing.py
+│   │
+│   ├── models/
+│   │   ├── lstm_model.py
+│   │   ├── attention_layer.py
+│   │   └── classifier.py
+│   │
+│   ├── drift/
+│   │   ├── latent_extractor.py
+│   │   ├── drift_detector.py
+│   │   └── drift_metrics.py
+│   │
+│   ├── adaptation/
+│   │   └── selective_finetune.py
+│   │
+│   ├── explainability/
+│   │   └── attention_explainer.py
+│   │
+│   └── utils/
+│       ├── metrics.py
+│       ├── logger.py
+│       └── visualization.py
+│
+├── scripts/
+│   ├── prepare_dataset.py
+│   ├── train_model.py
+│   ├── detect_drift.py
+│   ├── adapt_model.py
+│   └── evaluate_model.py
+│
+├── models/
+│   ├── checkpoints/
+│   │   ├── epoch10.pth
+│   │   └── epoch20.pth
+│   │
+│   └── trained_models/
+│       └── lstm_ids_model.pth
+│
+├── results/
+│   ├── metrics/
+│   │   └── evaluation_results.csv
+│   │
+│   ├── plots/
+│   │   ├── confusion_matrix.png
+│   │   ├── training_loss.png
+│   │   ├── drift_detection.png
+│   │   └── attention_heatmap.png
+│   │
+│   └── logs/
+│       └── training_log.txt
+│
+├── configs/
+│   └── config.yaml
+│
+├── reports/
+│   ├── ppt/
+│   │   └── btp_presentation.pptx
+│   │
+│   ├── figures/
+│   │   └── system_architecture.png
+│   │
+│   └── thesis/
+│       └── btp_thesis.tex
+│
+├── requirements.txt
+├── README.md
+└── main.py
